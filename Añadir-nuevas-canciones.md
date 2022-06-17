@@ -9,13 +9,21 @@ Para agregar una cancion de manera local tendras que hacer lo siguente:
 3. Agregar la portada de la cancion [255x255] en `source/images/`.
 4. Entrar en el archivo `player.js` ubicado en `source/scripts/` mediante tu editor de codigo.
 5. Ahi encontraras unas Arrays llamadas `filenames` y `imgfilenames`.
-6. Agrega una coma al final y pon entre comillas el nombre de los archivos de imagen y de audio. EJEMPLO: `var filenames = ["placeholder.ogg", "NenaMaldicion.mp3", "song1.ogg", "nuevacancion.mp3"];`.
-`var imgfilenames = ["placeholder.ogg", "NenaMaldicion.jpg", "song1.jpg", "nuevacancion.jpg"];`.
-7. Agrega un archivo Json llamado `3.json` (REEMPLAZA EL 3 POR EL NUMERO DE LA CANCION EN EL ARRAY) que contenga el nombre y artista de la cancion en la carpeta `source/others/json/`. EJEMPLO: 
-`{
+6. Agrega una coma al final y pon entre comillas el nombre de los archivos de imagen y de audio. 
+EJEMPLO:
+```
+var filenames = ["placeholder.ogg", "NenaMaldicion.mp3", "song1.ogg", "nuevacancion.mp3"];`
+
+var imgfilenames = ["placeholder.ogg", "NenaMaldicion.jpg", "song1.jpg", "nuevacancion.jpg"];
+```
+7. Agrega un archivo Json llamado `3.json` (REEMPLAZA EL 3 POR EL NUMERO DE LA CANCION EN EL ARRAY) que contenga el nombre y artista de la cancion en la carpeta `source/others/json/`. 
+EJEMPLO: 
+```
+{
     "name": "Nueva Cancion",
     "artist": "Nuevo Artista"
-}`
+}
+```
 8. Ahora estaria finalizado solo entra a player.html y agrega la id en el el query `?id=`. EJEMPLO: `player.html?id=3` (recuerda que las ids son por orden a array [de 0 a inf]).
 
 ## MANERA 2 [PAG OFICIAL]

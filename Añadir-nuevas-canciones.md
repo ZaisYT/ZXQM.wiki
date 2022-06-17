@@ -1,5 +1,3 @@
-# Para agregar nuevas canciones a ZXQM es muy facil, ahora te mostrare las 2 maneras.
-
 ## MANERA 1 [LOCAL]
 
 Para agregar una cancion de manera local tendras que hacer lo siguente:

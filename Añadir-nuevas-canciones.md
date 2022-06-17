@@ -32,3 +32,16 @@ player.html?id=3
 (recuerda que las ids son por orden de array [de 0 a inf]).
 
 ## MANERA 2 [PAG OFICIAL]
+
+Para añadir una cancion en nuestra pagina puedes de estas 2 formas.
+
+1. [Contactarnos](zxqm.cf/contact.html)
+
+2. Subir una Pull Request en github  con este formato
+```
+Nombre de la cancion: example
+Artista: example
+Link de referencia: youtube.com/?watch=example
+Tu correo: example@zxqm.cf
+Tu nombre: example name
+```

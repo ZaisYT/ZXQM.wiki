@@ -64,4 +64,4 @@ Para agregar una cancion en nuestra aplicacion puedes hacerlo de esta manera.
 ```
 npm run dist
 ```
-7. Abrir el archivo zxqm.exe ubicado en `dist/win-unpacked`.
+7. Abrir el archivo `zxqm.exe` ubicado en `dist/win-unpacked`.

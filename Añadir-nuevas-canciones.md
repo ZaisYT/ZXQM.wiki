@@ -34,3 +34,9 @@ Link de referencia: youtube.com/?watch=example
 Tu correo: example@zxqm.cf
 Tu nombre: example name
 ```
+
+## MANERA 3 [APLICACION]
+
+Para agregar una cancion en nuestra aplicacion puedes hacerlo de esta manera.
+
+1. Descargar el codigo de la aplicacion por medio de [este link](https://github.com/ZaisYT/ZXQM-APP) --> https://github.com/ZaisYT/ZXQM-APP
